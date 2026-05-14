@@ -1,0 +1,11 @@
+config/credentials.json
+config/token.json
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+venv/
+.venv/
+*.egg-info/
+dist/
